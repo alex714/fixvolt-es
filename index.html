@@ -1,127 +1,91 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FixVolt Engineering | Centro Técnico Polonia</title>
-    <style>
-        /* Используем системные шрифты, чтобы не ждать загрузки Google Fonts */
-        body { 
-            margin: 0; 
-            padding: 0; 
-            background-color: #0f172a; 
-            color: #ffffff; 
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* Навигация */
-        nav { 
-            background: #000000;
-            padding: 15px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 3px solid #ff6b00;
-        }
-        .logo { font-size: 22px; font-weight: 900; color: #fff; text-decoration: none; text-transform: uppercase; }
-        .logo span { color: #ff6b00; }
-        .nav-links a { color: #fff; text-decoration: none; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-left: 15px; }
-
-        /* Главный баннер */
-        .hero { 
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=1000');
-            background-size: cover;
-            background-position: center;
-            padding: 80px 20px;
-            text-align: center;
-        }
-        h1 { font-size: 38px; font-weight: 900; margin: 0 0 15px; line-height: 1.1; text-transform: uppercase; }
-        .hero p { font-size: 18px; color: #cbd5e1; max-width: 600px; margin: 0 auto 30px; }
-        
-        /* Кнопка WhatsApp */
-        .btn { 
-            background: #ff6b00; 
-            color: #fff; 
-            padding: 20px 40px; 
-            border-radius: 12px; 
-            text-decoration: none; 
-            font-weight: 900; 
-            font-size: 18px; 
-            display: inline-block;
-            box-shadow: 0 10px 30px rgba(255, 107, 0, 0.3);
-        }
-
-        /* Карточки услуг */
-        .grid { padding: 40px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-        .card { 
-            background: #1e293b; 
-            padding: 30px; 
-            border-radius: 20px; 
-            border-bottom: 4px solid #ff6b00;
-        }
-        .card h3 { color: #ff6b00; margin: 0 0 15px; font-size: 24px; text-transform: uppercase; }
-        .card p { color: #94a3b8; font-size: 16px; margin: 0; line-height: 1.6; }
-
-        /* Блок про Польшу (Контрастный) */
-        .hub {
-            background: #ffffff;
-            color: #0f172a;
-            margin: 20px;
-            padding: 40px 20px;
-            border-radius: 25px;
-            text-align: center;
-        }
-        .hub h2 { font-size: 28px; font-weight: 900; margin: 0 0 10px; }
-        .badge { background: #e11d48; color: #fff; padding: 5px 15px; border-radius: 8px; font-weight: 800; display: inline-block; margin-bottom: 15px; }
-
-        /* Футер */
-        footer { padding: 60px 20px; text-align: center; background: #000; border-top: 1px solid #334155; }
-        .wa-footer { color: #fff; text-decoration: none; font-size: 24px; font-weight: 900; display: block; }
-        .wa-footer span { color: #22c55e; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FixVolt.es | Reparación de inversores y electrónica de potencia | Buscamos partners en España</title>
+  <meta name="description" content="Reparación de inversores fotovoltaicos (Huawei, Solis, Deye, Sofar), BMS y electrónica de bombas de calor a nivel de componentes. Centro técnico en Polonia. Buscamos partners en España." />
+  <link rel="canonical" href="https://fixvolt.es/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="FixVolt.es — Reparación de inversores | Buscamos partners" />
+  <meta property="og:description" content="Reparación a nivel de componentes desde Polonia. Buscamos partners técnicos en España." />
+  <meta property="og:url" content="https://fixvolt.es/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <style>
+    :root { --bg:#0b0f17; --surface:#131a26; --text:#eef2f7; --muted:#9aa7b8; --accent:#f59e0b; --border:#263246; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+    header { border-bottom:1px solid var(--border); background:rgba(11,15,23,.94); position:sticky; top:0; z-index:20; }
+    .nav { display:flex; justify-content:space-between; align-items:center; min-height:68px; }
+    .brand { font-weight:800; font-size:1.2rem; }
+    .brand span { color:var(--accent); }
+    .btn { display:inline-flex; align-items:center; padding:11px 18px; border-radius:8px; font-weight:700; background:var(--accent); color:#0b0f17; }
+    .hero { padding:60px 0 40px; }
+    h1 { font-size:clamp(1.8rem,4vw,2.8rem); line-height:1.15; margin-bottom:14px; }
+    .hero p { color:var(--muted); max-width:780px; margin-bottom:24px; }
+    section { padding:50px 0; border-bottom:1px solid var(--border); }
+    h2 { font-size:1.5rem; margin-bottom:12px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:20px; }
+    .card h3 { margin-bottom:8px; }
+    .card p { color:var(--muted); font-size:.95rem; }
+    .partner-box { background:var(--surface); border:1px solid var(--accent); border-radius:12px; padding:24px; margin:20px 0; }
+    footer { padding:30px 0; color:var(--muted); text-align:center; font-size:.9rem; }
+  </style>
 </head>
 <body>
-
-<nav>
-    <a href="/" class="logo">FIX<span>VOLT</span></a>
-    <div class="nav-links">
-        <a href="/404.html">Errores</a>
-        <a href="https://wa.me/48512792248">WhatsApp</a>
+  <header>
+    <div class="container nav">
+      <a href="/" class="brand">FIX<span>VOLT</span>.ES</a>
+      <a href="https://wa.me/48512792248" class="btn">WhatsApp</a>
     </div>
-</nav>
+  </header>
 
-<section class="hero">
-    <h1>Ingeniería <br>Diagnóstica</h1>
-    <p>Soporte técnico avanzado y logística de recambios desde Polonia para toda España.</p>
-    <a href="https://wa.me/48512792248" class="btn">WhatsApp: +48 512 792 248</a>
-</section>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Reparación de inversores y electrónica de potencia</h1>
+        <p>Centro técnico en Polonia especializado en reparación a nivel de componentes de inversores fotovoltaicos (Huawei, Solis, Deye, Sofar, Growatt), sistemas BMS y electrónica de bombas de calor. Enviamos a toda España.</p>
+        <a href="https://wa.me/48512792248" class="btn">Contactar por WhatsApp: +48 512 792 248</a>
+      </div>
+    </section>
 
-<section class="grid">
-    <div class="card">
-        <h3>Solar</h3>
-        <p>Expertos en Huawei, Solis и Deye. Gestión de baterías LiFePO4 и balanceo de celdas.</p>
-    </div>
-    <div class="card">
-        <h3>Automoción</h3>
-        <p>Firmware и recambios para MG Motor, Omoda, BYD и Tesla. Soluciones DCT.</p>
-    </div>
-    <div class="card">
-        <h3>Industrial</h3>
-        <p>Diagnóstico de sistemas AdBlue (SCR) и desbloqueo de motor para flotas.</p>
-    </div>
-</section>
+    <section>
+      <div class="container">
+        <div class="partner-box">
+          <h2>Buscamos partners en España</h2>
+          <p>Estamos buscando talleres y técnicos en España interesados en colaborar. Podemos ofrecer soporte técnico, reparación de placas a nivel de componentes y logística desde Polonia.</p>
+          <p style="margin-top:12px;">Si tienes taller o trabajas con inversores, BMS o electrónica de potencia — escríbenos por WhatsApp.</p>
+        </div>
+      </div>
+    </section>
 
-<div class="hub">
-    <div class="badge">HUB CENTRAL POLONIA</div>
-    <h2>Logística Express</h2>
-    <p>Enviamos componentes electrónicos críticos a cualquier punto de España en 3-5 días.</p>
-</div>
+    <section>
+      <div class="container">
+        <h2>Qué reparamos</h2>
+        <div class="grid">
+          <div class="card"><h3>Inversores fotovoltaicos</h3><p>Huawei SUN2000, Solis, Deye, Sofar, Growatt. Reparación a nivel de componentes (IGBT, MOSFET, drivers, medición).</p></div>
+          <div class="card"><h3>BMS y baterías</h3><p>Problemas de comunicación BMS, placas de control, precharge, MOSFET.</p></div>
+          <div class="card"><h3>Bombas de calor</h3><p>Placas de control y módulos de potencia de compresores inverter (Daikin, Mitsubishi, Panasonic y otras).</p></div>
+          <div class="card"><h3>Otros</h3><p>Cargadores EV, UPS, controladores industriales — electrónica de potencia.</p></div>
+        </div>
+      </div>
+    </section>
 
-<footer>
-    <a href="https://wa.me/48512792248" class="wa-footer"><span>WA:</span> +48 512 792 248</a>
-    <p style="color: #64748b; margin-top: 20px; font-size: 12px;">FixVolt.es | Ingeniería y Recambios | 2026</p>
-</footer>
+    <section>
+      <div class="container">
+        <h2>Cómo trabajamos</h2>
+        <p>En lugar de cambiar placas enteras caras, localizamos el componente dañado y lo reparamos. Diagnóstico normalmente en 48h. Envío desde Polonia a toda España.</p>
+        <p style="margin-top:16px;"><strong>Contacto:</strong> WhatsApp +48 512 792 248</p>
+      </div>
+    </section>
+  </main>
 
+  <footer>
+    <div class="container">FixVolt.es • Centro técnico Polonia • Buscamos partners en España • WhatsApp +48 512 792 248</div>
+  </footer>
 </body>
 </html>
